@@ -1,0 +1,18 @@
+html,
+body {
+  padding-inline: 1em;
+}
+
+table {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  border: 1px solid black;
+}
+
+textarea {
+  
+}
